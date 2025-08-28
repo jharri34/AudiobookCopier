@@ -1,0 +1,11 @@
+
+[project]
+name = "audiobook_copier"
+version = "1.0.0"
+description = "A script to find and copy .m4b and .m4a audiobooks while extracting metadata."
+dependencies = [
+    "mutagen",
+]
+
+[tool.setuptools]
+packages = ["src"]
